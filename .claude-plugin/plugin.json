@@ -1,0 +1,26 @@
+{
+  "name": "sdlc",
+  "version": "0.1.0",
+  "description": "Senior-generalist working knowledge across the entire software development lifecycle. One assistant moves from product discovery through design, build, test, ship, and operate — putting on the right hat for the work at hand.",
+  "author": {
+    "name": "gthimmes"
+  },
+  "homepage": "https://github.com/gthimmes/devshop",
+  "repository": "https://github.com/gthimmes/devshop",
+  "license": "MIT",
+  "keywords": [
+    "sdlc",
+    "product-management",
+    "product-design",
+    "architecture",
+    "software-engineering",
+    "code-review",
+    "qa-automation",
+    "exploratory-testing",
+    "security-review",
+    "prd",
+    "adr",
+    "threat-model"
+  ],
+  "skills": ["./skills/"]
+}
